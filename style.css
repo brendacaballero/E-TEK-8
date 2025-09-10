@@ -1,0 +1,68 @@
+body {
+    background-color: rgb(210, 224, 251);
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: black;
+}
+
+header {
+    display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	align-content: center;
+}
+
+header img{
+    width: 50px;
+}
+
+div.box {
+    width: 300px;
+    height: 200px;
+    margin: 20px auto;
+    border: black solid 2px;
+    overflow-y: auto;
+    text-align: center;
+}
+
+section.boxs {
+    display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: space-around;
+	align-items: center;
+	align-content: center;
+}
+
+section.boxs div {
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+    background-color: #FEF9D9;
+    border-radius: 20px;
+    border: dotted 4px ;
+    text-align: center;
+    font-size: xx-large;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+
+}
+
+footer {
+    height: 100px;;
+}
+
+/* 4.- Crea una media query que cambie el color de fondo de la página a verde cuando el ancho de la pantalla sea menor a
+600px.*/
+
+@media (max-width: 600px) {
+    body {
+        background-color: rgb(227, 247, 199);
+    }
+}
+
+
